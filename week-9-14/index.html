@@ -12,15 +12,19 @@
 <body>
     <main> 
         <form>
-            <label for="show">Show Name:</label>
-            <input type="text" id="show" name="show">
+            <label for="show">Show Name</label>
+            <p> enter in the show name below</p>
+            <div class="input-group">
+            <!-- added in the input field for the show name -->
+            <input type="text" id="show" name="show" required placeholder="Enter show name" autocomplete="off">
             <button type="submit">Add Show</button>
+            </div>
         </form>
     </main>
     <section>
         <h2>Show List</h2>
-        <ul id="show-list">
-        </ul>
+        <ul id="show-list" aria-live="polite"></ul>
+        <p id="empty-message">No shows added yet.</p>
     </section>
     <script src="script.js"></script>
 </body>
