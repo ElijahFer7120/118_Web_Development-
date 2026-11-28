@@ -1,25 +1,54 @@
-### Project name ###
-the kamen rider database
+Project name: kamen rider database
 
-### purpose and intended users ###
-to have a database of every single kamen rider seasons for users who are fans of the franchise or people getting into the series themselves
+Selected project track: Resource Hub
 
-### required features ###
-- browsable list of the seasons
-- viewable seasons and synopsis
-- personalized watchlist 
-- seeing legal ways to watch it
-- markable seasons watched
+One-sentence description: a database of every kamen rider seasons in one website. 
 
-### stretched ###
-- filter by seasons or era
-- ratings of each seasons
-- more verified streaming regions
+Intended user or audience:people who are fans of the series or people getting in to it
 
-### out of scope ###
-- streaming the episode in the site itself
-- user accounts and social features
-- all of the spin-offs and summer movies of each rider seasons and the crossover movies
+Core purpose: a database of all the rider seasons available to watch legally
 
-### show and tell ###
-i will demonstrate by structuring my html code to be like a navigation type with a season list and details about the seasons, stylizing it to be line with the kamen rider branding, selecting the season will give your a tab of the information about the season itself thanks to javascript, user interactability with checkboxes and a watchlist builder, storing all the data in a separate data file with all the information, and if there are any problems, i will test the website myself and possibly debug any issues i may find. 
+Required pages/views/sections: possibly 3
+
+Required features:
+1.list of all the seasons
+2.views the synopsis of each seasons
+3.display verified links to each seasons to watch
+4.watchlist builder
+5.a check box
+
+Optional/stretch features:
+1.search filter
+2.progress indicator
+3.export or import watchlist 
+
+Out of scope:
+1.streaming the episodes to the site itself
+2.user account and public reviews
+3.extra materials like spin-offs, movies, and crossover events
+
+HTML structure plan:structure it with a navigation system, watchlist controls and a list of the seasons with details
+
+CSS styling/layout plan: a kamen rider theme
+
+JavaScript interaction plan: a script to make the watchlist builder function and marking the checkboxes
+
+Form/input plan:interactable buttons and a list builder
+
+Data/state plan:storing information in a separate data file and using browser storage 
+
+Performance/security/UX refinement plan: testing the site for any bugs to debug and verify certain aspects of the site to see it run well. 
+
+Simulated login disclosure, if used:
+
+Week 16 build priorities:
+1.the script
+2.the season database
+3.it's functions
+
+Week 17 presentation readiness priorities:
+1.how to explain each aspect of it
+2.how i code it
+3.why i picked it
+
+What I expect to be able to explain: how the website works and it's features
