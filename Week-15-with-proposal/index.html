@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Week 15</title>
+</head>
+<body>
+    <main class="container">
+    <h1>Christmas toys wisher</h1>
+    <p>Send your Christmas wishes to friends and family!</p>
+    <form class="wish-form">
+        <label for="name">Your Name:</label>
+        <input type="text" id="name" name="name" required>
+        <label for="type">Type of Toy:</label>
+        <select id="type" name="type" required>
+            <option value="vehicle">vehicle</option>
+            <option value="doll">doll/figurines</option>
+            <option value="board_game">board game</option>
+            <option value="educational">educational toy</option>   
+            <option value="electronic">electronic toy</option>
+        </select>
+        <label for="message">Your Message:</label>
+        <textarea id="message" name="message" required></textarea>
+        <button type="submit">Send Wish</button>
+    </form>
+    </main>
+<script src="script.js"></script>
+</body>
+</html>
