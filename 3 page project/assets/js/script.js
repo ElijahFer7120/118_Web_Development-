@@ -6,6 +6,12 @@ const seasons = {
     synopsis: "a crew of space pirates who travel to Earth to find the \"Greatest Treasure in the Universe\".",
     episodes: 51,
     watch: "there are no official streaming options available currently."
+    },
+    zyuranger: {
+    title: "Kyoryu Sentai Zyuranger",
+    synopsis: "a team of warriors who transform into dinosaurs to protect the Earth from evil forces.",
+    episodes: 50,
+    watch: "there are no official streaming options available currently but a Dvd release exists."
     }
 };
 

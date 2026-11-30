@@ -2,7 +2,7 @@
   --primary-color: #e4d7d7;
   --background-color: #040c02;
   --link-color: #f30707;
-  --ranger-background: #f40606;
+  --ranger-background: #00c113;
   --ranger-color: #000000;
   --card-background: rgb(0, 0, 0);
   --card-border: #fdfdfd;
@@ -21,7 +21,7 @@ body {
   background: var(--background-color);
   font-family: 'Orbitron', sans-serif;
   line-height: 1.6;
-  background-image: url("img/Herobg.jpg");
+  background-image: url("img/wp5222017 (2).jpg");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -104,14 +104,14 @@ a {
 }
 .season-button img {
   width: 100%;
-  max-width: 220px;
+  max-width: 150px;
   display: block;
   border-radius: 8px;
   transition: transform 0.2s;
 }
 .season-button:hover img,
 .season-button:focus-visible img {
-  transform: scale(1);
+  transform: scale(1.02);
 }
 .modal-overlay {
   position: fixed;
