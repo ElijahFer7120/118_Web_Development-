@@ -1,6 +1,13 @@
 const modal = document.getElementById("season-modal");
 const modalContent = document.getElementById("modal-content");
 const seasons = {
+    "Ex-Aid": {
+        title: "Kamen Rider Ex-Aid",
+        synopsis: "a doctor who transforms into Kamen Rider Ex-Aid to fight the Bugsters.",
+        episodes: 45,
+        watch: "https://www.youtube.com/playlist?list=PLRbPLAwA2c3o ",
+        status: "[two week limited time]"
+    },
     "build": {
     title: "Kamen Rider Build",
     synopsis: "a genius physicist who transforms into Kamen Rider Build to fight the Smash creatures.",
@@ -32,6 +39,7 @@ function showSeason(key) {
     <p>Synopsis: ${data.synopsis}</p>
     <p><strong>Episodes:</strong> ${data.episodes}</p>
     <p><strong>Where to watch:</strong> <a href="${data.watch}">${data.watch}</a></p>
+    <p><strong>Status:</strong> ${data.status || "N/A"}</p>
     `;
     modal.hidden = false;
 
