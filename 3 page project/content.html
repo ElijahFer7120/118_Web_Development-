@@ -14,9 +14,17 @@
         <main class="page">
             <section class="card-grid">
                 <article class="card">
-                    <h2>Content</h2>
-                    
-                    </ul>
+                    <button type="button" class="season-button" data-season="gokaigers">
+                <img src="assets/css/img/Gokaigers.jpg" alt="Kaizoku Sentai Gokaiger">
+                <span>Gokaigers</span>
+                    </button>
+
+                <div class="modal-overlay" id="season-modal" hidden>
+                <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+                <button type="button" class="modal-close" aria-label="Close">&times;</button>
+                <div id="modal-content"></div>
+                </div>
+                </div>
                 </article>
             <aside class="sidebar">
                 <h2>Navigation</h2>
@@ -29,5 +37,5 @@
             </section>
         </main>
     </body>
-    <script src="assets/js/scripts.js"></script>
+    <script src="assets/js/script.js"></script>
 </html>

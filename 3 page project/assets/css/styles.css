@@ -95,6 +95,53 @@ a {
   flex: 1.5;
 }
 
+.season-button {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  text-align: center;
+}
+.season-button img {
+  width: 100%;
+  max-width: 220px;
+  display: block;
+  border-radius: 8px;
+  transition: transform 0.2s;
+}
+.season-button:hover img,
+.season-button:focus-visible img {
+  transform: scale(1.05);
+}
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+.modal-overlay[hidden] { display: none; }
+.modal {
+  position: relative;
+  background: #fff;
+  color: #111;
+  width: min(90%, 500px);
+  max-height: 80vh;
+  overflow-y: auto;
+  padding: 1.5rem;
+  border-radius: 10px;
+}
+.modal-close {
+  position: absolute;
+  top: 8px;
+  right: 12px;
+  background: none;
+  border: none;
+  font-size: 1.8rem;
+  cursor: pointer;
+}
 @media (max-width: 950px) {
   .card-grid {
     flex-direction: column;
