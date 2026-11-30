@@ -1,15 +1,15 @@
 const modal = document.getElementById("season-modal");
 const modalContent = document.getElementById("modal-content");
 const seasons = {
-    gokaigers: {
-    title: "Kaizoku Sentai Gokaiger",
-    synopsis: "a crew of space pirates who travel to Earth to find the \"Greatest Treasure in the Universe\".",
-    episodes: 51,
+    build: {
+    title: "Kamen Rider Build",
+    synopsis: "a genius physicist who transforms into Kamen Rider Build to fight the Smash creatures.",
+    episodes: 49,
     watch: "there are no official streaming options available currently."
     },
-    zyuranger: {
-    title: "Kyoryu Sentai Zyuranger",
-    synopsis: "a team of warriors who transform into dinosaurs to protect the Earth from evil forces.",
+    geats: {
+    title: "Kamen Rider Geats",
+    synopsis: "a group of heroes who use the power of the Desire Grand Prix to fight evil.",
     episodes: 50,
     watch: "there are no official streaming options available currently but a Dvd release exists."
     }
