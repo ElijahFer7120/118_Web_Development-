@@ -1,52 +1,51 @@
 # Capstone Project
 
-Project name: kamen rider database
+Project name: Checklist Builder
 
-Selected project track: Resource Hub
+Selected project track: Task app
 
-One-sentence description: a database of every kamen rider seasons in one website. 
+One-sentence description: a checklist builder to make your own list of whatever it is
 
-Intended user or audience:people who are fans of the series or people getting in to it
+Intended user or audience:General people who wanted to make a list
 
-Core purpose: a database of all the rider seasons available to watch legally
+Core purpose: to make a list of anything 
 
 Required pages/views/sections: 2 (possibly)
 
 ##  Feature Lists
 
 Required features:
-1. list of the seasons
-2. views the synopsis of each seasons
-3. display verified links to each seasons to watch
-4. watchlist builder
+1. removable bit
+2. viewable list
+3. display the item in the list
+4. list builder
 5. a check box
 
 Optional/stretch features:
 1. search filter
-2. progress indicator
-3. export or import watchlist 
+2. export or import watchlist 
 
 Out of scope:
-1. streaming the episodes to the site itself
+1. links to online stores to get them 
 2. user account and public reviews
-3. extra materials like spin-offs, movies, and crossover events
+3. price tracking 
 
 ## Build Plan
 
 HTML structure plan:
-- structure it with a navigation system, watchlist controls and a list of the seasons with details
+- a lot of form and ls formats in this html plan 
 
 CSS styling/layout plan: 
-- styling it in a kamen rider theme
+- a type bar on top with the list on the bottom of the page
 
 JavaScript interaction plan: 
-- when the user clicks on one of the seasons, it renders a tab that tells what the synopsis is and where to watch the season legally 
+- when the user adds something to list, it will be saved in the list below and 
 
 Form/input plan:
-- I will create a clickable poster to render in those informations and create a userbase watchlist builder. 
+- I will create a type down system to type the thing you want in the list and the ability to move or delete the item off the list 
 
 Data/state plan:
-- I will possibly make a database to store those seasons and it's informations
+- I will possibly make a save state for this type of list 
 
 Performance/security/UX refinement plan: 
 - Testing the site for any bugs to debug and verify certain aspects of the site to see it run well. 
@@ -58,13 +57,13 @@ Simulated login disclosure, if used:
 
 Week 16 build priorities:
 1. the script
-2. the season database
+2. the database and save states
 3. it's functions
 
 Week 17 presentation readiness priorities:
 1. how to explain each aspect of it
 2. how i code it
-3.why i picked it
+3. why i picked it
 
 What I expect to be able to explain: 
 - how the website works and it's features

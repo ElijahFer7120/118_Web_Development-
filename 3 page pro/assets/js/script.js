@@ -1,17 +1,25 @@
 const modal = document.getElementById("season-modal");
 const modalContent = document.getElementById("modal-content");
 const seasons = {
-    build: {
+    "build": {
     title: "Kamen Rider Build",
     synopsis: "a genius physicist who transforms into Kamen Rider Build to fight the Smash creatures.",
     episodes: 49,
     watch: "there are no official streaming options available currently."
     },
-    geats: {
+
+    "zero-one": {
+    title: "Kamen Rider Zero-One",
+    synopsis: "a young man who becomes Kamen Rider Zero-One to fight the rogue Humagears.",
+    episodes: 46,
+    watch: "https://tubitv.com/series/300008056/kamen-rider-zero-one?start=true&tracking=google-feed&utm_source=google-feed"
+    },
+
+    "geats": {
     title: "Kamen Rider Geats",
     synopsis: "a group of heroes who use the power of the Desire Grand Prix to fight evil.",
-    episodes: 50,
-    watch: "there are no official streaming options available currently but a Dvd release exists."
+    episodes: 49,
+    watch: "https://tubitv.com/series/300002569/kamen-rider-geats"
     }
 };
 
@@ -23,9 +31,14 @@ function showSeason(key) {
     <h3 id="modal-title">${data.title}</h3>
     <p>Synopsis: ${data.synopsis}</p>
     <p><strong>Episodes:</strong> ${data.episodes}</p>
-    <p><strong>Where to watch:</strong> ${data.watch}</p>
+    <p><strong>Where to watch:</strong> <a href="${data.watch}">${data.watch}</a></p>
     `;
     modal.hidden = false;
+
+    const watchLink = modalContent.querySelector("p strong + a");
+    if (watchLink) {
+        watchLink.setAttribute("target", "_blank");
+    }
 }
 
 function closeModal() {
