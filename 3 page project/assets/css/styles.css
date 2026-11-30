@@ -111,7 +111,7 @@ a {
 }
 .season-button:hover img,
 .season-button:focus-visible img {
-  transform: scale(1.05);
+  transform: scale(1);
 }
 .modal-overlay {
   position: fixed;
@@ -143,6 +143,7 @@ a {
   border: none;
   font-size: 1.8rem;
   cursor: pointer;
+  color: #f7f7f7;
 }
 @media (max-width: 950px) {
   .card-grid {

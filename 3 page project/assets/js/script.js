@@ -3,7 +3,7 @@ const modalContent = document.getElementById("modal-content");
 const seasons = {
     gokaigers: {
     title: "Kaizoku Sentai Gokaiger",
-    synopsis: "Pirates search for the Greatest Treasure in the Universe...",
+    synopsis: "a crew of space pirates who travel to Earth to find the \"Greatest Treasure in the Universe\".",
     episodes: 51,
     watch: "there are no official streaming options available currently."
     }
@@ -15,7 +15,7 @@ function showSeason(key) {
 
     modalContent.innerHTML = `
     <h3 id="modal-title">${data.title}</h3>
-    <p>${data.synopsis}</p>
+    <p>Synopsis: ${data.synopsis}</p>
     <p><strong>Episodes:</strong> ${data.episodes}</p>
     <p><strong>Where to watch:</strong> ${data.watch}</p>
     `;
