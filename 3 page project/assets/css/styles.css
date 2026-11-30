@@ -2,8 +2,8 @@
   --primary-color: #e4d7d7;
   --background-color: #040c02;
   --link-color: #f30707;
-  --rider-background: #06f41e;
-  --rider-color: #000000;
+  --ranger-background: #f40606;
+  --ranger-color: #000000;
   --card-background: rgb(0, 0, 0);
   --card-border: #fdfdfd;
   --sidebar-background: rgb(11, 0, 0);
@@ -20,7 +20,7 @@ body {
   background: var(--background-color);
   font-family: 'Orbitron', sans-serif;
   line-height: 1.6;
-  background-image: url("img/wp5222017.jpg");
+  background-image: url("img/image(2).jpg");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -32,18 +32,17 @@ a {
   color: var(--link-color);
 }
 
-.Rider {
-  background: var(--rider-background);
-  color: var(--rider-color);
+.Ranger {
+  background: var(--ranger-background);
+  color: var(--ranger-color);
   padding: 6px 12px;
-  background-image: url('img/download.png');
   background-size: contain;
   background-position: 100% 50%;
   background-repeat: no-repeat;
 }
 
-.Rider h1,
-.Rider p {
+.Ranger h1,
+.Ranger p {
   max-width: 1400px;
   margin-left: auto;
   margin-right: auto;
