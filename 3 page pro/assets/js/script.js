@@ -8,6 +8,7 @@ const seasons = {
     watch: "https://www.youtube.com/playlist?list=PLRbPLAwA2c3o ",
     status: "[two week limited time]"
     },
+
     "build": {
     title: "Kamen Rider Build",
     synopsis: "a genius physicist who transforms into Kamen Rider Build to fight the Smash creatures.",
@@ -18,7 +19,7 @@ const seasons = {
     "zero-one": {
     title: "Kamen Rider Zero-One",
     synopsis: "a young man who becomes Kamen Rider Zero-One to fight the rogue Humagears.",
-    episodes: 46,
+    episodes: 51,
     watch: "https://tubitv.com/series/300008056/kamen-rider-zero-one?start=true&tracking=google-feed&utm_source=google-feed",
     status: "[permanent]"
     },
