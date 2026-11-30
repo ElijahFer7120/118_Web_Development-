@@ -5,7 +5,7 @@ const seasons = {
     title: "Kaizoku Sentai Gokaiger",
     synopsis: "Pirates search for the Greatest Treasure in the Universe...",
     episodes: 51,
-    watch: "https://example.com/gokaiger"
+    watch: "there are no official streaming options available currently."
     }
 };
 
@@ -17,9 +17,7 @@ function showSeason(key) {
     <h3 id="modal-title">${data.title}</h3>
     <p>${data.synopsis}</p>
     <p><strong>Episodes:</strong> ${data.episodes}</p>
-    <p><strong>Where to watch:</strong>
-        <a href="${data.watch}" target="_blank" rel="noopener">Watch now</a>
-    </p>
+    <p><strong>Where to watch:</strong> ${data.watch}</p>
     `;
     modal.hidden = false;
 }

@@ -125,13 +125,15 @@ a {
 .modal-overlay[hidden] { display: none; }
 .modal {
   position: relative;
-  background: #fff;
-  color: #111;
+  background: #0b0000;
+  color: #f7f7f7;
   width: min(90%, 500px);
   max-height: 80vh;
   overflow-y: auto;
   padding: 1.5rem;
   border-radius: 10px;
+  border-width: 2px;
+  border-style: solid;
 }
 .modal-close {
   position: absolute;

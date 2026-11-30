@@ -8,10 +8,10 @@ Intended user or audience:people who are fans of the series or people getting in
 
 Core purpose: a database of all the rider seasons available to watch legally
 
-Required pages/views/sections: 1
+Required pages/views/sections: 2 (possibly)
 
 Required features:
-1.list of all the seasons
+1.list of the seasons
 2.views the synopsis of each seasons
 3.display verified links to each seasons to watch
 4.watchlist builder
