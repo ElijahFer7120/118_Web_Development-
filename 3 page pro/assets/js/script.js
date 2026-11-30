@@ -1,6 +1,13 @@
 const modal = document.getElementById("season-modal");
 const modalContent = document.getElementById("modal-content");
 const seasons = {
+    "ichigo": {
+    title: "Kamen Rider Ichigo",
+    synopsis: "a man who transforms into Kamen Rider Ichigo to fight evil.",
+    episodes: 98,
+    watch: "https://www.youtube.com/playlist?list=PLKytEzmkU5jI",
+    status: "[permanent]"
+    },
     "Ex-Aid": {
     title: "Kamen Rider Ex-Aid",
     synopsis: "a doctor who transforms into Kamen Rider Ex-Aid to fight the Bugsters.",
