@@ -2,8 +2,8 @@
   --primary-color: #e4d7d7;
   --background-color: #040c02;
   --link-color: #f30707;
-  --ranger-background: #00c113;
-  --ranger-color: #000000;
+  --rider-background: #00c113;
+  --rider-color: #000000;
   --card-background: rgb(0, 0, 0);
   --card-border: #fdfdfd;
   --sidebar-background: rgb(11, 0, 0);
@@ -45,17 +45,17 @@ a {
   color: var(--link-color);
 }
 
-.Ranger {
-  background: var(--ranger-background);
-  color: var(--ranger-color);
+.Rider {
+  background: var(--rider-background);
+  color: var(--rider-color);
   padding: 6px 12px;
   background-size: contain;
   background-position: 100% 50%;
   background-repeat: no-repeat;
 }
 
-.Ranger h1,
-.Ranger p {
+.Rider h1,
+.Rider p {
   max-width: 1400px;
   margin-left: auto;
   margin-right: auto;
