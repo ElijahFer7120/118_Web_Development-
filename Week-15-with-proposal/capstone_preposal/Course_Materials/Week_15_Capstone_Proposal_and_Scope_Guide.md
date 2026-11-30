@@ -29,13 +29,13 @@ Out of scope:
 
 HTML structure plan:structure it with a navigation system, watchlist controls and a list of the seasons with details
 
-CSS styling/layout plan: a kamen rider theme
+CSS styling/layout plan: styling it in a kamen rider theme
 
-JavaScript interaction plan: a script to make the watchlist builder function and marking the checkboxes
+JavaScript interaction plan: when the user clicks on one of the seasons, it renders a tab that tells what the synopsis is and where to watch the season legally 
 
-Form/input plan:interactable buttons and a list builder
+Form/input plan:i will create a clickable poster to render in those informations and create a userbase watchlist builder. 
 
-Data/state plan:storing information in a separate data file and using browser storage 
+Data/state plan:i will possibly make a database to store those seasons and it's informations
 
 Performance/security/UX refinement plan: testing the site for any bugs to debug and verify certain aspects of the site to see it run well. 
 
