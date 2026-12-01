@@ -8,6 +8,7 @@ const seasons = {
     watch: "https://www.youtube.com/playlist?list=PLKytEzmkU5jI",
     status: "[permanent]"
     },
+    
     "Ex-Aid": {
     title: "Kamen Rider Ex-Aid",
     synopsis: "a doctor who transforms into Kamen Rider Ex-Aid to fight the Bugsters.",
@@ -39,6 +40,7 @@ const seasons = {
     status: "[permanent]"
     }
 };
+
 
 function showSeason(key) {
     const data = seasons[key];
