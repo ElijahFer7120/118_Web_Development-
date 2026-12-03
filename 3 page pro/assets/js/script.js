@@ -89,6 +89,126 @@ const seasons = {
     status: "[available through DVD]"
     },
 
+    "Ryuki": {
+    title: "Kamen Rider Ryuki",
+    synopsis: "Shinji Kido becomes Kamen Rider Ryuki to participate in the Rider Battle and protect innocent lives.",
+    episodes: 50,
+    watch: "https://pluto.tv/us/shows/kamen-rider-ryuki/?utm_medium=textsearch&utm_source=google",
+    status: "[Permanent]"
+    },
+
+    "Faiz": {
+    title: "Kamen Rider Faiz",
+    synopsis: "Takumi Inui transforms into Kamen Rider Faiz to fight the Orphnoch.",
+    episodes: 50,
+    watch: "No available streaming options currently.",
+    status: "[null]"
+    },
+
+    "Blade": {
+    title: "Kamen Rider Blade",
+    synopsis: "Kazuma Kenzaki becomes Kamen Rider Blade to fight the Undead and protect humanity.",
+    episodes: 49,
+    watch: "No available streaming options currently.",
+    status: "[null]"
+    },
+
+    "Hibiki": {
+    title: "Kamen Rider Hibiki",
+    synopsis: "Hibiki, a master of the Oni arts, fights monstrous creatures called Makamou.",
+    episodes: 48,
+    watch: "No available streaming options currently.",
+    status: "[null]"
+    },
+
+    "Kabuto": {
+    title: "Kamen Rider Kabuto",
+    synopsis: "Souji Tendou becomes Kamen Rider Kabuto to fight the Worms and protect humanity.",
+    episodes: 49,
+    watch: "No available streaming options currently.",
+    status: "[null]"
+    },
+
+    "Den-O": {
+    title: "Kamen Rider Den-O",
+    synopsis: "Ryotaro Nogami becomes Kamen Rider Den-O to fight the Imagin and protect the timeline.",
+    episodes: 49,
+    watch: "No available streaming options currently.",
+    status: "[null]"
+    },
+
+    "Kiva": {
+    title: "Kamen Rider Kiva",
+    synopsis: "Wataru Kurenai becomes Kamen Rider Kiva to fight the Fangire race and protect humanity.",
+    episodes: 48,
+    watch: "No available streaming options currently.",
+    status: "[null]"
+    },
+
+    "Decade": {
+    title: "Kamen Rider Decade",
+    synopsis: "Tsukasa Kadoya becomes Kamen Rider Decade to travel through different Rider worlds and protect them.",
+    episodes: 31,
+    watch: "No available streaming options currently.",
+    status: "[null]"
+    },
+
+    "W": {
+    title: "Kamen Rider W",
+    synopsis: "Shotaro Hidari and Philip combine to become Kamen Rider W to fight Dopants and protect Futo City.",
+    episodes: 49,
+    watch: "No available streaming options currently.",
+    status: "[null]"
+    },
+
+    "OOO": {
+    title: "Kamen Rider OOO",
+    synopsis: "Eiji Hino becomes Kamen Rider OOO to fight the Greeed and protect humanity.",
+    episodes: 48,
+    watch: "No available streaming options currently.",
+    status: "[null]"
+    },
+
+    "Fourze": {
+    title: "Kamen Rider Fourze",
+    synopsis: "Gentarou Kisaragi becomes Kamen Rider Fourze to fight the Zodiarts and protect his friends.",
+    episodes: 48,
+    watch: "No available streaming options currently.",
+    status: "[null]"
+    },
+
+    "Wizard": {
+    title: "Kamen Rider Wizard",
+    synopsis: "Haruto Soma becomes Kamen Rider Wizard to fight the Phantoms and protect humanity.",
+    episodes: 53,
+    watch: "No available streaming options currently.",
+    status: "[null]"
+    },
+
+    "Gaim": {
+    title: "Kamen Rider Gaim",
+    synopsis: "Kouta Kazuraba becomes Kamen Rider Gaim to fight the Inves and protect the world.",
+    episodes: 47,
+    watch: "No available streaming options currently.",
+    status: "[null]"
+    },
+
+    "Drive": {
+    title: "Kamen Rider Drive",
+    synopsis: "Shinnosuke Tomari becomes Kamen Rider Drive to fight the Roidmudes and protect humanity.",
+    episodes: 48,
+    watch: "No available streaming options currently.",
+    status: "[null]"
+    },
+
+    "Ghost": {
+    title: "Kamen Rider Ghost",
+    synopsis: "Takeru Tenkuji becomes Kamen Rider Ghost to fight the Ganma and protect humanity.",
+    episodes: 50,
+    watch: "No available streaming options currently.",
+    status: "[null]"
+    },
+
     "Ex-Aid": {
     title: "Kamen Rider Ex-Aid",
     synopsis: "Emu Hojo, a doctor who transforms into Kamen Rider Ex-Aid to fight the Bugsters.",
@@ -97,7 +217,7 @@ const seasons = {
     status: "[two week limited time]"
     },
 
-    "build": {
+    "Build": {
     title: "Kamen Rider Build",
     synopsis: "Sento Kiryu, a genius physicist who transforms into Kamen Rider Build to fight the Smash creatures.",
     episodes: 49,
@@ -105,7 +225,15 @@ const seasons = {
     status: "[not available officially]",
     },
 
-    "zero-one": {
+    "Zi-O": {
+    title: "Kamen Rider Zi-O",
+    synopsis: "Sougo Tokiwa, a high school student who becomes Kamen Rider Zi-O to fight the Time Jackers.",
+    episodes: 49,
+    watch: "No available streaming options currently.",
+    status: "[null]"
+    },
+
+    "Zero-One": {
     title: "Kamen Rider Zero-One",
     synopsis: "Aruto Hiden, a young man who becomes Kamen Rider Zero-One to fight the rogue Humagears.",
     episodes: 51,
@@ -113,12 +241,60 @@ const seasons = {
     status: "[permanent]"
     },
 
-    "geats": {
+    "Saber": {
+    title: "Kamen Rider Saber",
+    synopsis: "Touma Kamiyama, a novelist who transforms into Kamen Rider Saber to fight the Megid.",
+    episodes: 49,
+    watch: "No available streaming options currently.",
+    status: "[null]"
+    },
+
+    "Revice": {
+    title: "Kamen Rider Revice",
+    synopsis: "Ikki Igarashi transforms into Kamen Rider Revice to fight the Deadmans organization.",
+    episodes: 50,
+    watch: "No available streaming options currently.",
+    status: "[null]"
+    },
+
+    "Geats": {
     title: "Kamen Rider Geats",
     synopsis: "Ace Ukiyo and a group of heroes who use the power of the Desire Grand Prix to fight evil in the world of Kamen Rider Geats.",
     episodes: 49,
     watch: "https://tubitv.com/series/300002569/kamen-rider-geats",
     status: "[permanent]"
+    },
+
+    "Gotchard": {
+    title: "Kamen Rider Gotchard",
+    synopsis: "Hotaro Ichinose transforms into Kamen Rider Gotchard to fight the evil forces threatening the world.",
+    episodes: 49,
+    watch: "No available streaming options currently.",
+    status: "[null]"
+    },
+
+    "Gavv": {
+    title: "Kamen Rider Gavv",
+    synopsis: "A hero who transforms into Kamen Rider Gavv to fight evil forces.",
+    episodes: 49,
+    watch: "No available streaming options currently.",
+    status: "[null]"
+    },
+
+    "Zeztz": {
+    title: "Kamen Rider Zeztz",
+    synopsis: "A hero who transforms into Kamen Rider Zeztz to fight evil forces.",
+    episodes: 49,
+    watch: "https://www.youtube.com/playlist?list=PLK4udCtPz63k",
+    status: "[Permanent]"
+    },
+
+    "MY-TH": {
+    title: "Kamen Rider MY-TH",
+    synopsis: "A hero who transforms into Kamen Rider MY-TH to fight evil forces.",
+    episodes: 49,
+    watch: "https://www.youtube.com/playlist?list=PLZM4yPsYEvN0.",
+    status: "[Ongoing, limited time airing]"
     }
 };
 
