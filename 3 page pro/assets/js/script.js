@@ -3,15 +3,95 @@ const modalContent = document.getElementById("modal-content");
 const seasons = {
     "ichigo": {
     title: "Kamen Rider Ichigo",
-    synopsis: "a man who transforms into Kamen Rider Ichigo to fight evil.",
+    synopsis: "College student Takeshi Hongo is turned into a cyborg by the evil group Shocker, escapes, and fights their monsters alongside fellow Rider Hayato Ichimonji.",
     episodes: 98,
     watch: "https://www.youtube.com/playlist?list=PLKytEzmkU5jI",
     status: "[permanent]"
     },
+
+    "V3": {
+    title: "Kamen Rider V3",
+    synopsis: "Shiro Kazami becomes Kamen Rider V3 to fight the evil organization Destron after his family is killed.",
+    episodes: 52,
+    watch: "https://www.amazon.com/dp/B0DGVTP4BX?lv=shuf&channelId=500&plpRedirect=mhFallback",
+    status: "[available in Amazon through blu-ray]"
+    },
+
+    "X": {
+    title: "Kamen Rider X",
+    synopsis: "Keisuke Jin transforms into Kamen Rider X to fight the evil organization G.O.D.",
+    episodes: 35,
+    watch: "https://www.amazon.com/dp/B0F8FPB535?lv=shuf&channelId=500&plpRedirect=mhFallback",
+    status: "[available in Amazon through blu-ray]"
+    },
+
+    "amazon": {
+    title: "Kamen Rider Amazon",
+    synopsis: "Daisuke Yamamoto transforms into Kamen Rider Amazon to fight the evil organization Geddon.",
+    episodes: 24,
+    watch: "https://mediaocd.com/product/kamen-rider-amazon-blu-ray/",
+    status: "[available through blu-ray]"
+    },
+
+    "stronger": {
+    title: "Kamen Rider Stronger",
+    synopsis: "Shigeru Jo transforms into Kamen Rider Stronger to fight the evil organization Black Satan.",
+    episodes: 39,
+    watch: "https://mediaocd.com/product/kamen-rider-stronger-complete-collection-blu-ray/",
+    status: "[available through blu-ray]"
+    },
+
+    "SkyRider": {
+    title: "Kamen Rider SkyRider",
+    synopsis: "Hiroshi Tsukuba transforms into Kamen Rider SkyRider to fight the evil organization Neo-Shocker.",
+    episodes: 54,
+    watch: "https://mediaocd.com/product/kamen-rider-skyrider-the-complete-series-blu-ray/",
+    status: "[available through blu-ray]"
+    },
+
+    "Super-1": {
+    title: "Kamen Rider Super-1",
+    synopsis: "Kazuya Oki transforms into Kamen Rider Super-1 to fight the evil organization Dogma Kingdom.",
+    episodes: 48,
+    watch: " https://www.amazon.com/dp/B0HDMW9T71?lv=shuf&channelId=500&plpRedirect=mhFallback",
+    status: "[available through blu-ray]"
+    },
     
+    "black": {
+    title: "Kamen Rider Black",
+    synopsis: "Kotaro Minami transforms into Kamen Rider Black to fight the evil organization Gorgom.",
+    episodes: 51,
+    watch: "https://mediaocd.com/product/kamen-rider-black-blu-ray/",
+    status: "[available through blu-ray]"
+    },
+
+    "black-rx": {
+    title: "Kamen Rider Black RX",
+    synopsis: "Kotaro Minami transforms into Kamen Rider Black RX to fight the evil organization Crisis Empire.",
+    episodes: 47,
+    watch: "https://www.amazon.com/dp/B0C76GGM73?lv=shuf&channelId=500&plpRedirect=mhFallback",
+    status: "[available through blu-ray]"
+    },
+
+    "Kuuga": {
+    title: "Kamen Rider Kuuga",
+    synopsis: "Adventurer Yusuke Godai links with an ancient belt to fight the Gurongi monsters while working alongside police officers.",
+    episodes: 49,
+    watch: "https://pluto.tv/us/shows/kamen-rider-kuuga/?utm_medium=textsearch&utm_source=google",
+    status: "[available through streaming]"
+    },
+
+    "Agito": {
+    title: "Kamen Rider Agito",
+    synopsis: "Amnesiac Shoichi Tsugami awakens as Agito to fight mysterious beings called the Unknown alongside other Riders.",
+    episodes: 51,
+    watch: "https://www.amazon.com/KAMEN-RIDER-AGITO-COMPLETE-SUBTITLES/dp/B0HR5PDP99/ref=sr_1_3?dib=eyJ2IjoiMSJ9.xyETuMlcdmZ1BOKRvo0wftHiwNoJpPH8fvg7Tj5a0CVYR8lI94d1jynaOqcLFxH1x5DLKiGWNimt49r8Cen_MUMRePggud3-LlXOSyITz5QZBpJbeRIaOk9Z32KwnDAwc68MN2hebZysXO1NeeYixokfF4Bdwnljg4cOUBxNSx6BalRansXK7j8g66xuFKLerlUCcmi11PagWIViLYJbbdik9xrSQoSgJFjvIVKen6m0L37sm79fURGuy-qPksiaHPOQVHd1vdVp-MEHQ6DluwbMXhPqBvYdLa3s4m_Nwy0.uDuW-l5A1TqPbDuci_gsee2rvInRmEJqlXYJGSb47H0&dib_tag=se&keywords=kamen+rider+agito&qid=1796158242&sr=8-3",
+    status: "[available through DVD]"
+    },
+
     "Ex-Aid": {
     title: "Kamen Rider Ex-Aid",
-    synopsis: "a doctor who transforms into Kamen Rider Ex-Aid to fight the Bugsters.",
+    synopsis: "Emu Hojo, a doctor who transforms into Kamen Rider Ex-Aid to fight the Bugsters.",
     episodes: 45,
     watch: "https://www.youtube.com/playlist?list=PLRbPLAwA2c3o ",
     status: "[two week limited time]"
@@ -19,14 +99,15 @@ const seasons = {
 
     "build": {
     title: "Kamen Rider Build",
-    synopsis: "a genius physicist who transforms into Kamen Rider Build to fight the Smash creatures.",
+    synopsis: "Sento Kiryu, a genius physicist who transforms into Kamen Rider Build to fight the Smash creatures.",
     episodes: 49,
     watch: "there are no official streaming options available currently.",
+    status: "[not available officially]",
     },
 
     "zero-one": {
     title: "Kamen Rider Zero-One",
-    synopsis: "a young man who becomes Kamen Rider Zero-One to fight the rogue Humagears.",
+    synopsis: "Aruto Hiden, a young man who becomes Kamen Rider Zero-One to fight the rogue Humagears.",
     episodes: 51,
     watch: "https://tubitv.com/series/300008056/kamen-rider-zero-one?start=true&tracking=google-feed&utm_source=google-feed",
     status: "[permanent]"
@@ -34,7 +115,7 @@ const seasons = {
 
     "geats": {
     title: "Kamen Rider Geats",
-    synopsis: "a group of heroes who use the power of the Desire Grand Prix to fight evil.",
+    synopsis: "Ace Ukiyo and a group of heroes who use the power of the Desire Grand Prix to fight evil in the world of Kamen Rider Geats.",
     episodes: 49,
     watch: "https://tubitv.com/series/300002569/kamen-rider-geats",
     status: "[permanent]"
