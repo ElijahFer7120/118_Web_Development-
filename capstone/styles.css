@@ -5,7 +5,6 @@ body {
     display: flex;
     flex-direction: column;
     align-items: center;
-    justify-content: flex-start;
     min-height: 100vh;
     box-sizing: border-box;
     gap: 20px;
@@ -16,8 +15,6 @@ body {
 }
 
 main {
-    display: flex;
-    flex-direction: column;
     padding: 20px;
 }
 
@@ -42,7 +39,6 @@ section {
 form {
     display: flex;
     align-items: center;
-    justify-content: space-between;
     margin-bottom: 20px;
     flex-wrap: wrap;
     gap: 10px;
@@ -67,7 +63,6 @@ ul {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    justify-content: flex-start;
     list-style-type: none;
     padding: 0;
 }
@@ -101,7 +96,6 @@ button {
     border: none;
     cursor: pointer;
     border-radius: 4px;
-    transition: background-color 0.3s ease;
 
 }
 
@@ -133,11 +127,9 @@ button:hover {
 section h2 {
     margin-top: 0;
     font-size: 1.5em;
-    font-weight: bold;
     margin-bottom: 10px;
     text-transform: uppercase;
     letter-spacing: 1px;
-    text-align: left;
 }
 
 @media (max-width: 480px) {
