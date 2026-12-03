@@ -1,7 +1,7 @@
 body {
     font-family: Arial, sans-serif;
     margin: 0;
-    background-color: #f4f4f4;
+    background-color: #6b6a6a;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -22,7 +22,12 @@ main {
 }
 
 main, section {
-    width: min(100%, 800px);
+    width: min(100%, 680px);
+    padding: 24px;
+    background: #fff;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
     box-sizing: border-box;
 }
 
@@ -43,6 +48,20 @@ form {
     gap: 10px;
 }
 
+form label {
+    font-weight: 700;
+    width: 100%;
+}
+
+form input {
+    min-height: 44px;
+    flex: 1;
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
 ul {
     width: 100%;
     display: flex;
@@ -59,14 +78,20 @@ li {
     justify-content: space-between;
     background-color: #fff;
     margin-bottom: 10px;
-    padding: 10px;
-    border: 1px solid #ccc;
+    padding: 12px;
+    border: 1px solid #e1e7f0;
     flex-wrap: wrap;
     gap: 10px;
+    border-radius: 10px;
 }
 
 li label {
     overflow-wrap: anywhere;
+}
+
+li label input:checked + span {
+    color: #7a879b;
+    text-decoration: line-through;
 }
 
 button {
@@ -113,4 +138,15 @@ section h2 {
     text-transform: uppercase;
     letter-spacing: 1px;
     text-align: left;
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 20px 12px;
+    }
+
+    form input,
+    form button {
+        width: 100%;
+    }
 }

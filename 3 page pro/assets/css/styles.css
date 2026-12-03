@@ -65,6 +65,9 @@ a {
   max-width: 1400px;
   border-radius: 16px;
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+  border-color: black;
+  border-width: 2px;
+  border-style: solid;
 }
 
 .Rider h1,
