@@ -275,7 +275,7 @@ const seasons = {
 
     "Gavv": {
     title: "Kamen Rider Gavv",
-    synopsis: "A hero who transforms into Kamen Rider Gavv to fight evil forces.",
+    synopsis: "Shoma, a human-Granute hybrid who flees another world and transforms into the snack-powered Kamen Rider Gavv to stop secret alien monsters from kidnapping humans for addictive \"Dark Treats.\"",
     episodes: 49,
     watch: "No available streaming options currently.",
     status: "[null]"
@@ -283,7 +283,7 @@ const seasons = {
 
     "Zeztz": {
     title: "Kamen Rider Zeztz",
-    synopsis: "A hero who transforms into Kamen Rider Zeztz to fight evil forces.",
+    synopsis: "Kamen Rider Zeztz follows Baku Yorozu, an unlucky young man who uses his lucid dreaming skills as a secret agent codenamed \"Code Number: Seven\" to enter people's dreams and stop monstrous \"Nightmares\" from crossing into the real world.",
     episodes: 49,
     watch: "https://www.youtube.com/playlist?list=PLK4udCtPz63k",
     status: "[Permanent]"
@@ -291,7 +291,7 @@ const seasons = {
 
     "MY-TH": {
     title: "Kamen Rider MY-TH",
-    synopsis: "A hero who transforms into Kamen Rider MY-TH to fight evil forces.",
+    synopsis: "Kamen Rider MY-TH follows Sora Otosumi, a cynical butler and \"meister\" to Yuna Mizuki, who secretly transforms into a mouse-themed Rider to hunt mysterious monsters called Fukashigi.",
     episodes: 49,
     watch: "https://www.youtube.com/playlist?list=PLZM4yPsYEvN0.",
     status: "[Ongoing, limited time airing]"
