@@ -15,7 +15,7 @@
 
  3. possibly grasping on the new concepts that we're firehosed on me. it was hard to me to comprehend them and how will i add it to my 3 page thing i had going on. so i made a routine of creating a folder for each week assignments and having them contain for possible future use. 
 
- 6. orginally, i just went around and tapping each lines of code to see where the problem in a tedious manner. And I had to call in cash to help with debugging the code itself. i eventually decided that i could use AI with helping swat any bugs that are causing problems and maybe figure new and better solutions. 
+ 6. originally, i just went around and tapping each lines of code to see where the problem in a tedious manner. And I had to call in cash to help with debugging the code itself. i eventually decided that i could use AI with helping swat any bugs that are causing problems and maybe figure new and better solutions. 
 
  10. probably all three aspects of this course, Java, html, and css. I mainly to hone in my coding work for css without major help with AI and learning a bit more about javascript for possible general use outside of websites. Html feels like a no brainer thing for me but i still wish to hone in on that one too. 
 
